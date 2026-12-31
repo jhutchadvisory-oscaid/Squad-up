@@ -28,11 +28,13 @@ The site asks search engines not to list it. When you launch for real, remove `X
 | `public/extra.js` | Hiking, golf, netball, races, fair teams, game day and scores |
 | `public/look.js` | Screens and helpers shared by the design, such as squad crests and photo upload |
 | `public/flood.js`, `flood.css` | The Floodlight design: sport scenes, the ring, and the main screens |
+| `public/season.js`, `season.css` | Levels, points, six-week seasons, the city league, share pictures and called-off games |
+| `public/main.js` | Starts the app |
 | `public/*.webp` | 3D sport scenes made for this app. The `-front` files are the cut-outs that sit in front of the time |
 | `public/kit.js`, `kit.css` | Shared engine: navigation, saving, chat, safety and alerts |
 | `public/icons.js` | Icons |
 
-The scripts load in the order listed in `index.html`, and `flood.js` must stay last because it starts the app.
+The scripts load in the order listed in `index.html`, and `main.js` must stay last because it starts the app.
 
 ## Before real people use it
 
