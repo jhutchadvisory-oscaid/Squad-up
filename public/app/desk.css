@@ -60,3 +60,7 @@ body:is([data-scr=ob1],[data-scr=ob2],[data-scr=ob3],[data-scr=make],[data-scr=e
 /* words on a squad card sit on solid colour, the picture starts after them */
 .sqc{position:relative;isolation:isolate}.sqc::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(90deg,rgba(10,14,20,.5) 30%,rgba(10,14,20,.28) 66%,transparent 96%)}
 @media (min-width:901px) and (min-height:540px){.wl .tx{width:min(620px,46%)}.wl h1{white-space:nowrap}[data-scr=ob1] .two{grid-template-columns:repeat(5,1fr)}[data-scr=ob1] .two .sp-t:last-child:nth-child(odd){grid-column:auto}[data-scr=ob1] .sp-t b{font-size:16px;left:12px}}
+/* people asking to join */
+.rqr{gap:8px}.rqp{display:flex;align-items:center;gap:12px;flex:1;min-width:0;text-align:left}.rqr .btn.sm{flex:none;width:auto;min-width:0;padding:0 14px}
+.fd .row .btn{white-space:nowrap;padding-left:12px;padding-right:12px}
+@media (min-width:700px) and (min-height:540px){#toast{top:86px!important;bottom:auto!important}}
