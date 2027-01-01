@@ -48,5 +48,5 @@ footer{padding:30px var(--gut) 44px;display:flex;gap:14px 40px;flex-wrap:wrap;al
 .city::before{background:linear-gradient(90deg,#2a5f18 4%,#2a5f18d0 38%,#2a5f1800 66%)}
 @media(max-width:900px){.city::before{background:linear-gradient(#2a5f18 10%,#2a5f18b0)}}
 @media(min-width:901px){.row .kit,.end .kit{top:auto;bottom:-3%;translate:-50% 0}}
-@media(min-width:901px){.row .kit{bottom:-9%}.end .kit{bottom:-17%}.city{grid-template-columns:1fr;gap:36px}.duel{justify-content:start}}
+@media(min-width:901px){.row .kit{bottom:-9%}.end .kit{bottom:-12%}.city{grid-template-columns:1fr;gap:36px}.duel{justify-content:start}}
 @media(min-width:901px){.row .kit{width:max(150cqw,92cqh)}.end .kit{width:max(100cqw,96cqh)}}
