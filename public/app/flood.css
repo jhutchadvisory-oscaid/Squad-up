@@ -81,4 +81,4 @@ body[data-scr=browse] .body,body[data-scr=squads] .body,body[data-scr=chats] .bo
 /* people on the front page, and five buttons along the bottom */
 .pfh{display:flex;align-items:center;gap:13px;margin-bottom:10px}.pfh b{font-size:min(15cqw,60px);line-height:1;letter-spacing:-.05em;font-weight:780}.fd .pno{width:60px;padding:0;display:grid;place-items:center}
 .nav .gl button{width:58px}
-@media (min-width:880px) and (min-height:540px){.pfh b{font-size:44px}.fd .pno{width:52px}}
+@media (min-width:700px) and (min-height:540px){.pfh b{font-size:44px}.fd .pno{width:52px}}

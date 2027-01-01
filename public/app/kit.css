@@ -12,7 +12,6 @@ button:disabled{cursor:default}
 svg{display:block}.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.i.s{width:17px;height:17px}.i.l{width:28px;height:28px}
 .i.fill{fill:currentColor}
 #app{position:relative;height:100%;max-width:440px;margin:0 auto;background:var(--bg);overflow:hidden;display:flex;flex-direction:column;isolation:isolate}
-@media(min-width:600px) and (min-height:600px){#app{height:min(900px,calc(100% - 40px));margin-top:max(20px,calc((100vh - 900px)/2));border-radius:38px;box-shadow:0 0 0 9px #0c0c0e,0 30px 80px rgba(0,0,0,.35)}}
 #view{flex:1;min-height:0;position:relative}
 .scr{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--bg)}
 .scr.push{animation:push .28s cubic-bezier(.2,.8,.2,1)}.scr.pop{animation:pop .22s cubic-bezier(.2,.8,.2,1)}

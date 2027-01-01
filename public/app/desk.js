@@ -1,5 +1,5 @@
 /* The same app on a computer: menu along the top, games and people side by side, chats in two panes. Layout is in desk.css */
-const DESK = matchMedia('(min-width:880px) and (min-height:540px)'), wide = () => DESK.matches;
+const DESK = matchMedia('(min-width:700px) and (min-height:540px)'), wide = () => DESK.matches;
 DESK.addEventListener('change', () => { UI.fy = UI.fi = 0; draw(); });
 const deskNav = c => { const u = unread(), on = { game: 'play', day: 'play', rate: 'you', match: 'partners', squad: 'squads', chat: 'chats', level: 'you', season: 'season', races: 'you', race: 'you', edit: 'you', safe: 'you', make: 'host' }[c] || c;
   return `<div class="dn"><button class="lg" ${at('_tab', 'play')} aria-label="Squad-up, next games">${MARK}squad-up</button>${[['play', 'Next up'], ['browse', 'Games'], ['partners', 'People'], ['squads', 'Squads'], ['season', 'League'], ['chats', 'Chats']].map(([k, l]) => `<button class="dl" ${at('_tab', k)} ${on === k ? 'aria-current="page"' : ''}>${l}${k === 'chats' && u ? `<em>${u}</em>` : ''}</button>`).join('')}<span style="flex:1"></span><button class="pill" ${at('cities')}>${ic('map-pin', 's')}${here()}</button>${bell()}<button class="btn sm" ${at('newG')}>Host a game</button><button class="dme" ${at('_tab', 'you')} aria-label="You" ${on === 'you' ? 'aria-current="page"' : ''}>${face(S.me.f, 42)}</button></div>`; };
