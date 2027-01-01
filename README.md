@@ -27,7 +27,9 @@ The site asks search engines not to list it. When you launch for real, remove `X
 | `public/app.js` | Sports, sample people and games, and the main screens |
 | `public/extra.js` | Hiking, golf, netball, races, fair teams, game day and scores |
 | `public/look.js` | Screens and helpers shared by the design, such as squad crests and photo upload |
-| `public/flood.js`, `flood.css` | The Floodlight design: sport scenes, the ring, and the main screens |
+| `public/flood.js`, `flood.css` | The main screens, and the picture that shows who is in and where the gaps are |
+| `public/above.css` | The look: white pages, sport pages in the colour of their court |
+| `public/spots.js` | Where players stand in each sport's picture. `padel.webp` is the empty court, `padel-p.webp` the cut-out players, `padel-all.webp` a full game |
 | `public/season.js`, `season.css` | Levels, points, six-week seasons, the city league, share pictures and called-off games |
 | `public/main.js` | Starts the app |
 | `public/*.webp` | 3D sport scenes made for this app. The `-front` files are the cut-outs that sit in front of the time |
