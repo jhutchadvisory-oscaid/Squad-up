@@ -55,3 +55,5 @@ body:is([data-scr=ob1],[data-scr=ob2],[data-scr=ob3],[data-scr=make],[data-scr=e
 [data-scr=you] .body{grid-template-columns:270px minmax(0,1fr);gap:0 32px}[data-scr=you] .yo .bigr>div .mg{width:120px!important;height:120px!important}
 .two1{width:calc(100% - 40px)}.cl{width:264px;padding-right:12px}.cl h1{font-size:32px}
 }
+
+.wl .wk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
