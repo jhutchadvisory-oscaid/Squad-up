@@ -2,32 +2,34 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Squad-up: somebody near you is one player short</title>
-<meta name="description" content="Find people near you to play sport with. A working prototype with made-up people, games and venues.">
+<title>Squad-up: find somebody to play with</title>
+<meta name="description" content="Find a running partner, someone to ride with, or a game near you that needs one more. A working prototype with made-up people, games and venues.">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="app/icon-192.png"><link rel="apple-touch-icon" href="app/apple-touch-icon.png"><link rel="stylesheet" href="site.css">
 </head>
 <body>
 <nav aria-label="Main"><a class="lg" href="./"><svg viewBox="0 0 28 28" aria-hidden="true"><g fill="currentColor"><circle cx="7" cy="7" r="6"/><circle cx="21" cy="7" r="6"/><circle cx="7" cy="21" r="6"/></g><circle cx="21" cy="21" r="4.700" fill="none" stroke-width="2.600"/></svg>squad-up</a>
-<span class="l"><a href="#sports">Sports</a><a href="#levels">Levels</a><a href="#safe">Staying safe</a></span><a class="go sm" href="app/">Open the demo</a></nav>
+<span class="l"><a href="#ways">How it works</a><a href="#sports">Sports</a><a href="#levels">Levels</a><a href="#safe">Staying safe</a></span><a class="go sm" href="app/">Open the demo</a></nav>
 <main>
-<header class="hero"><h1>Somebody near you is one player short</h1><p id="say" aria-live="polite">Five games are on tonight and every one has a gap. Tap an orange ring to fill it.</p></header>
+<header class="hero"><h1>Somebody near you wants to play too</h1><p id="say" aria-live="polite">A runner at your pace, or the game that needs one more. Tap an orange ring to join in.</p></header>
 <div class="row" id="row"></div>
+<section class="ways" id="ways"><div style="--fl:#9a4026"><div class="duo" id="duo"></div><div class="tx"><h2>Find a person</h2><p>Someone to run, ride or climb with who lives nearby and goes at your pace. We show you when you're both free, you ask, and if they say yes you plan it together.</p><a class="go wh" href="app/">Find a partner in the demo</a></div></div>
+<div style="--fl:#174f8f"><div class="duo" id="four"></div><div class="tx"><h2>Find a game</h2><p>Padel needing a fourth, five-a-side needing a keeper. See who's in and what it costs, then take the spot. Or put up your own game and let it fill.</p><a class="go wh" href="app/">Join a game in the demo</a></div></div></section>
 <section class="how"><h2>Turning up is the hard part, so we made it easy</h2>
 <div><svg viewBox="0 0 100 100" style="rotate:-80deg" aria-hidden="true"><g fill="none" stroke-width="13" stroke-linecap="round"><circle cx="50" cy="50" r="40" stroke="#dcdfe4" pathLength="400" stroke-dasharray="72 28"/><circle cx="50" cy="50" r="40" stroke="#15171c" pathLength="400" stroke-dasharray="72 328"/></g></svg><h3>Say what you play and when you're free</h3><p>Two minutes, and nobody asks you to rate yourself out of ten. You pick something like "couch to 5k" or "played properly".</p></div>
-<div><svg viewBox="0 0 100 100" style="rotate:-80deg" aria-hidden="true"><g fill="none" stroke-width="13" stroke-linecap="round"><circle cx="50" cy="50" r="40" stroke="#dcdfe4" pathLength="400" stroke-dasharray="72 28"/><circle cx="50" cy="50" r="40" stroke="#15171c" pathLength="400" stroke-dasharray="72 28 72 28 72 128"/></g></svg><h3>Join a gap, or start a game and let it fill</h3><p>See who's in, how far it is and what it costs. Host one and we find the people you're missing.</p></div>
-<div><svg viewBox="0 0 100 100" style="rotate:-80deg" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="none" stroke="#ff6a2b" stroke-width="13"/></svg><h3>Play, then do it again next week</h3><p>Keep the people you liked. Turn a good game into a weekly one, or a squad with its own badge.</p></div></section>
+<div><svg viewBox="0 0 100 100" style="rotate:-80deg" aria-hidden="true"><g fill="none" stroke-width="13" stroke-linecap="round"><circle cx="50" cy="50" r="40" stroke="#dcdfe4" pathLength="400" stroke-dasharray="72 28"/><circle cx="50" cy="50" r="40" stroke="#15171c" pathLength="400" stroke-dasharray="72 28 72 28 72 128"/></g></svg><h3>Pick a person, or pick a game</h3><p>Ask one person for a Tuesday run, or join ten others for netball. You see how far it is, how good they are and how often they turn up.</p></div>
+<div><svg viewBox="0 0 100 100" style="rotate:-80deg" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="none" stroke="#ff6a2b" stroke-width="13"/></svg><h3>Play, then do it again next week</h3><p>Keep the people you liked. A good run turns into every Tuesday, and a good game turns into a squad with its own badge.</p></div></section>
 <section class="ten" id="sports" style="margin-top:0"><div class="tx"><h2>Ten sports, all of them better with company</h2><p id="sp"></p><ul id="sl"></ul></div><div class="pic" id="pic"></div></section>
-<section class="lev" id="levels"><div class="hd"><h2>Your ring fills up when you turn up</h2><p>Points come from making games happen. Joining the one that needed you counts for more than being the best player in it.</p></div><div class="lvs" id="lvs"></div></section>
-<section class="city"><div><h2>Play for your city</h2><p>Every game scores for where you live. Cities meet head to head each week, and after six weeks the top one takes the season. Only each city's best hundred players count, so the big ones can't just outnumber you.</p></div><div class="duel"><span>Bristol</span><b class="w">4,218</b><span>Cardiff</span><b class="w">4,190</b></div></section>
+<section class="lev" id="levels"><div class="hd"><h2>Your ring fills up when you turn up</h2><p>Points come from showing up, whether that was a run with one other person or a full side of netball. Nobody gets any for being the best player there.</p></div><div class="lvs" id="lvs"></div></section>
+<section class="city"><div><h2>Play for your city</h2><p>Every run, ride and game scores for where you live. Cities meet head to head each week, and after six weeks the top one takes the season. Only each city's best hundred players count, so the big ones can't just outnumber you.</p></div><div class="duel"><span>Bristol</span><b class="w">4,218</b><span>Cardiff</span><b class="w">4,190</b></div></section>
 <section class="safe" id="safe"><h2>Meeting strangers, done properly</h2><dl>
 <div><dt>Real people only</dt><dd>Everyone has their ID and face checked before they can play.</dd></div>
-<div><dt>Public places only</dt><dd>Games happen at pitches, courts, parks and tracks. Never at somebody's house.</dd></div>
-<div><dt>Women-only games</dt><dd>They only appear to women, and hosts can set any game up that way.</dd></div>
-<div><dt>Somebody always knows</dt><dd>Choose a person you trust. If a game ends and nobody has checked in, we message them.</dd></div>
+<div><dt>Public places only</dt><dd>Meet at pitches, courts, parks and tracks. Never at somebody's house.</dd></div>
+<div><dt>Women only, if you like</dt><dd>Any run, ride or game can be set up for women only, and then only women see it.</dd></div>
+<div><dt>Somebody always knows</dt><dd>Choose a person you trust. Share your plan with them before you meet, and if it ends and you haven't checked in, we message them.</dd></div>
 <div><dt>A private word afterwards</dt><dd>We ask if you felt comfortable. Only our safety team sees the answer.</dd></div></dl></section>
-<section class="end"><div class="tx"><h2>There's a space for you</h2><p>The demo is the whole app, on a phone or a computer. Join a game, host one, chat to the others and climb a level.</p><a class="go wh" href="app/">Open the demo</a></div><div class="gm" id="last"></div></section>
+<section class="end"><div class="tx"><h2>There's a space for you</h2><p>The demo is the whole app, on a phone or a computer. Ask somebody for a run, join a game, host your own and climb a level.</p><a class="go wh" href="app/">Open the demo</a></div><div class="gm" id="last"></div></section>
 </main>
-<footer><span class="lg"><svg viewBox="0 0 28 28" aria-hidden="true"><g fill="currentColor"><circle cx="7" cy="7" r="6"/><circle cx="21" cy="7" r="6"/><circle cx="7" cy="21" r="6"/></g><circle cx="21" cy="21" r="4.700" fill="none" stroke-width="2.600"/></svg>squad-up</span><p class="mute">This is a prototype. The people, games, cities' scores and venues are made up, and nothing you do here costs anything.</p></footer>
+<footer><span class="lg"><svg viewBox="0 0 28 28" aria-hidden="true"><g fill="currentColor"><circle cx="7" cy="7" r="6"/><circle cx="21" cy="7" r="6"/><circle cx="7" cy="21" r="6"/></g><circle cx="21" cy="21" r="4.700" fill="none" stroke-width="2.600"/></svg>squad-up</span><p class="mute">This is a prototype. The people, sessions, cities' scores and venues are made up, and nothing you do here costs anything.</p></footer>
 <script src="app/spots.js"></script><script src="site.js"></script>
 </body></html>

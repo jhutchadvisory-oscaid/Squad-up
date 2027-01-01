@@ -32,6 +32,7 @@ The site asks search engines not to list it. When you launch for real, remove `X
 | `public/app/above.css` | The look: white pages, sport pages in the colour of their court |
 | `public/app/spots.js` | Where players stand in each sport's picture. `padel.webp` is the empty court, `padel-p.webp` the cut-out players, `padel-all.webp` a full game |
 | `public/app/season.js`, `season.css` | Levels, points, six-week seasons, the city league, share pictures and called-off games |
+| `public/app/pairs.js` | Finding one person to play with: people on the front page, asking them, and planning a session for two |
 | `public/app/desk.js`, `desk.css` | The computer layout: top menu, games side by side, two-pane chats. Used from 880px wide |
 | `public/app/view.js` | The small "Phone view" button shown on a computer |
 | `public/app/main.js` | Starts the app |
