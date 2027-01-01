@@ -113,7 +113,7 @@ Object.assign(A, {
   _back: () => UI.payS ? false : back(), _close: () => { if (UI.payS) return false; UI.sheet = null; }, _tab: tab, _go: v => { const [n, p] = v.split('|'); go(n, p); },
   _chat: id => { UI.draft = ''; go('chat', id); }, _quick: q => sendMsg(q), _send: () => sendMsg(UI.draft),
   _toggle: p => set(p, !get(p)), _set: v => { const i = v.indexOf('='); set(v.slice(0, i), v.slice(i + 1)); }, _num: v => { const [p, d, lo, hi] = v.split('|'); set(p, clamp(+get(p) + +d, +lo, +hi)); },
-  _pay: then => { if (UI.payS) return false; UI.payS = 1; setTimeout(() => { UI.payS = 2; draw(); setTimeout(() => { UI.payS = 0; UI.sheet = null; A[then](UI.payArg); save(); draw(); }, 950); }, 850); },
+  _pay: then => { if (UI.payS) return false; UI.payS = 1; const u = UI.sheet, n = cur(); setTimeout(() => { if (UI.sheet !== u || cur() !== n) return UI.payS = 0; UI.payS = 2; draw(); setTimeout(() => { if (UI.sheet !== u || cur() !== n) return UI.payS = 0; UI.payS = 0; UI.sheet = null; A[then](UI.payArg); save(); draw(); }, 950); }, 850); },
   _reset: () => sheet(() => `${shHead('Start again?', "This clears everything you've done in this prototype and takes you back to the welcome screen.")}<button class="btn" ${at('_reset2')}>Clear and restart</button>`),
   _reset2: () => { S = fresh(); UI.sheet = null; dir = ''; }
 });
